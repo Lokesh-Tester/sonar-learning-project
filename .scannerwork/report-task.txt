@@ -1,0 +1,6 @@
+projectKey=test-project
+serverUrl=http://localhost:9000
+serverVersion=26.3.0.120487
+dashboardUrl=http://localhost:9000/dashboard?id=test-project
+ceTaskId=a88c94c7-af48-4292-a390-d763c8f75bd4
+ceTaskUrl=http://localhost:9000/api/ce/task?id=a88c94c7-af48-4292-a390-d763c8f75bd4
